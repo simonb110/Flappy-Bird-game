@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Press Start 2P', cursive;   
+}
+
+body {
+    background-image: url('assets/flappy-bird-background-gecj5m4a9yhhjp87.jpg');
+    background-color: blueviolet; 
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    overflow: hidden; 
+    text-align: center;
+}
+
+#igrica {
+    display: block;
+    margin: 0 auto;
+   
+}
+
+footer {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    pointer-events: none; 
+}
+
+nav#donji-meni > ul > li {
+    display: inline-block;
+    padding: 5px 15px;
+    list-style: none;
+    pointer-events: auto; 
+}
+
+nav#donji-meni > ul > li > a{
+    text-decoration: none;
+    color: white;
+    text-shadow: 2px 2px 0 #000;
+    font-size: 16px;
+}
+nav#donji-meni > ul > li > a.active{
+    background-color: #000;
+    border-radius: 5px;
+}
+
+nav#donji-meni > ul > li > a:hover {
+    color: yellow;
+}
